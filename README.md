@@ -22,7 +22,19 @@ Instead of using this code of conduct to distribute blame and point fingers, it 
 One way of living by this code of conduct is to discuss (publicly) what you get out of it, what this means for your software and where you see your software could be better.
 
 ### Show it
-![<scc v0.1/>](https://raw.githubusercontent.com/eklem/software-code-of-conduct/master/src/scc-tag-light-regular-twocolor-v0.1.svg) Software Code of Conduct v0.1
+
+#### Just tag:
+
+<img width="92" height="34" alt="scc" src="https://github.com/user-attachments/assets/67369997-fc82-4d86-8a14-379aa863f40b" />
+
+#### Tag with version:
+
+<img width="140" height="34" alt="scc v01" src="https://github.com/user-attachments/assets/acae1f9c-8230-427d-92d5-bd6615aad2ef" />
+
+#### Tag with version and full name:
+
+<img width="385" height="39" alt="scc v01 Software Code of Conduct" src="https://github.com/user-attachments/assets/526bb932-2e28-4f48-bb28-5ea2d5ff2066" />
+
 
 ## What is this?
 A take on "[Guilds, Ethics, and Software Engineering as one of The Professions](https://hackernoon.com/why-isnt-software-engineering-a-profession-68d1900112fc)". Develop this code of conduct into something companies will follow and developers to demand (and then follow) when they apply for a job.
@@ -31,4 +43,4 @@ Another source for inspiration is Nodejs' [code of conduct](https://github.com/n
 
 Would be nice to develop the code of conduct over time and let companies apply to a certain version.
 
-[Ideas and comments](https://github.com/eklem/software-code-of-conduct/issues/new) are welcome!
+[Ideas and comments](https://github.com/Software-Code-of-Conduct/software-code-of-conduct/issues) are welcome!
