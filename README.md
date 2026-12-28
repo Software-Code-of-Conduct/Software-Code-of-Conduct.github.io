@@ -2,11 +2,11 @@
 A code of conduct for software companies and their employees. Standards to live by when developing human friendly code.
 
 ## The Software
-The software developed with this code of conduct is **human friendly** and does not directly or indirectly help to:
-* Lie
-* Physically harm
-* Steal
-* Harass in any way
+The software developed with this code of conduct is **human friendly** and does not directly or indirectly in any way help to:
+1. Lie
+2. Physically harm
+3. Steal
+4. Harass
 
 ## The organization and employer
 We strive to live by the Software Code of Conduct. That means that the software we make should follow the code of conduct described here. Also, our employees should have the necessary tools available to make this happen.
