@@ -1,4 +1,4 @@
-<img width="562" height="32" alt="v0.1 Software Code of Conduct" src="https://github.com/user-attachments/assets/7a0026a1-ffa3-4eab-8fbc-f722bc07b7e6" />
+<img width="579" height="54" alt="scc v01 Software Code of Conduct" src="https://github.com/user-attachments/assets/bee49f54-2931-43ff-9968-d4dff3d1e1ec" />
 
 # Software Code of Conduct
 A code of conduct for software companies and their employees. Standards to live by when developing human friendly code.
