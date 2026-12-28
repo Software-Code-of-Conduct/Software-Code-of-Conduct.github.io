@@ -1,6 +1,6 @@
 {
   "name": "software-code-of-conduct",
-  "version": "0.1.0",
+  "version": "0.1",
   "description": "A code of conduct for software companies and their employees. Standards to live by when developing human friendly code.",
   "main": "README.md",
   "scripts": {
