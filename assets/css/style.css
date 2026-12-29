@@ -1,8 +1,3 @@
----
----
-
-@import "{{ site.theme }}";
-
 @font-face {
   src: url("../fonts/Firava.woff2") format("woff2-variations");
   font-display: swap;
