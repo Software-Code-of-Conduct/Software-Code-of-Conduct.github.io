@@ -19,9 +19,9 @@
 }
 
 body {
-  font-family: "firava", sans-serif; !important
-  font-size:large; !important
-  font-optical-sizing: auto; !important
-  font-weight: 300; !important
-  font-style: normal; !important
+  font-family: "firava", sans-serif !important;
+  font-size:large !important;
+  font-optical-sizing: auto !important;
+  font-weight: 300 !important;
+  font-style: normal !important;
 }
